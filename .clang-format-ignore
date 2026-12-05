@@ -1,0 +1,4 @@
+# Generated/static mesh and texture tables; keep numeric data compact.
+include/model.hpp
+include/teto.hpp
+include/rt_sphere.hpp
