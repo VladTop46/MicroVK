@@ -6,3 +6,6 @@
 
 # Local-only demo mesh and texture
 /include/teto.hpp
+
+# Host CMake build
+/build/

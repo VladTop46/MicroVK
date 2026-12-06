@@ -122,3 +122,11 @@ MicroVK code is licensed under the [BSD 3-Clause License](LICENSE).
 Copyright (c) 2026 **VladTop46**.
 
 Source redistributions must retain the copyright notice, license conditions and disclaimer. Binary redistributions must reproduce them in the accompanying documentation or other materials. This preserves attribution; a visible credit in the application UI is not required. The author's name may not be used to endorse derived products without permission. See `LICENSE` for the full terms.
+
+## Experimental multibackend work
+
+See [Multibackend foundation](docs/MULTIBACKEND.md) for the portable interface and host shader compiler.
+
+Desktop software runtime (Native / ESP32 Strict): [build and profile documentation](docs/DESKTOP_RUNTIME.md).
+
+Desktop scheduler Stage 3: see [docs/STAGE3.md](docs/STAGE3.md).
